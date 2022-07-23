@@ -1,7 +1,7 @@
 Welcome to the probniREP wiki!
 
 
-<img style="float: left;" src="https://loremflickr.com/320/240" alt="img"/>
+<img src="https://loremflickr.com/320/240" alt="img" style="float:left;"/>
 
 tekst ajnfkjnd skjgf fsdf 
 
