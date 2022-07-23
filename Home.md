@@ -1,12 +1,7 @@
 Welcome to the probniREP wiki!
 
 
-`<div style="display:inline-block;vertical-align:top;">
-<img src="https://loremflickr.com/320/240" alt="img"/>
-</div>
-<div style="display:inline-block;">
-<p>
-Here goes the text content.
-</p>
-</div
-`
+<img style="float: right;" src="https://loremflickr.com/320/240" alt="img"/>
+
+tekst ajnfkjnd skjgf fsdf 
+
