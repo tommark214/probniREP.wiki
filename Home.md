@@ -2,7 +2,7 @@ Welcome to the probniREP wiki!
 
 <p align="left">
 
-<img src="https://loremflickr.com/320/240" alt="img"/> gfdsg dsf ggd f asdg sa s fsf
+<img src="https://loremflickr.com/320/240" align="left" alt="img"/> gfdsg dsf ggd f asdg sa s fsf
 
 </p>
 
