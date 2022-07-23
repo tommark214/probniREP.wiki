@@ -1,11 +1,11 @@
 Welcome to the probniREP wiki!
 
 
-<div>
-<div style="float: left">
-<img src="https://loremflickr.com/320/240" />
+<div style="display:inline-block;vertical-align:top;">
+<img src="https://loremflickr.com/320/240" alt="img"/>
 </div>
-<div>
-Text content goes here
-</div>
-</div>
+<div style="display:inline-block;">
+<p>
+Here goes the text content.
+</p>
+</div
